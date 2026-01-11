@@ -1,9 +1,3 @@
-# Treasure Inside - Book Digitization Platform
-
-A Flask-based web application for digitizing physical books through OCR (Optical Character Recognition). Upload photos of book pages, automatically extract text, and export to Word documents.
-
-## Features
-
 - **Book Management**: Create and organize digital books with metadata
 - **Photo Upload**: Upload multiple pages at once from your phone or computer
 - **Image Processing**: Automatic image enhancement for better OCR results
@@ -220,3 +214,4 @@ For issues or questions:
 ## Contributing
 
 This is a deployment-ready version of the Treasure Within book digitization platform, configured specifically for cloud deployment on Render.com.
+
