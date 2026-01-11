@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: treasure-inside
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: false
+      - key: OCR_LANGUAGE
+        value: eng
+    disk:
+      name: treasure-inside-disk
+      mountPath: /opt/render/project/src/uploads
+      sizeGB: 10
+
+databases:
+  - name: treasure-inside-db
+    plan: free
+    databaseName: bookdigitizer
+    user: bookdigitizer
